@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tony Stark</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="nav">
+      <a href="#" class="active" data-page="home">Home</a>
+      <a href="#" data-page="about">About</a>
+      <a href="#" data-page="resume">Resume</a>
+      <a href="#" data-page="portfolio">Portfolio</a>
+    </div>
+    <a href="tel:+94715493540" class="call-now">📞 Call Now</a>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="page active">
+    <div class="home-content fade-in">
+      <div class="info">
+        <h1>TONY <span>STARK</span></h1>
+        <p>An Avenger (Iron Man)</p>
+        <div class="buttons">
+          <button class="btn" onclick="window.location.href='https://image2url.com/images/1761658277351-4e574742-77ac-49ce-aed8-65dadf4d5f0a.png'">Resume</button>
+          <button class="btn-outline" onclick="window.location.href='https://image2url.com/images/1761659126986-897e68bb-fd4a-489f-810f-d8ed72f2d487.png'">Portfolio</button>
+        </div><br>
+        <div class="socials">
+          <a href="https://www.instagram.com/acchuuuu77/" target="_blank">Instagram</a>
+          <a href="https://wa.link/k5kxji" target="_blank">Whatsapp</a>
+          <a href="https://www.facebook.com/profile.php?id=100069189835446" target="_blank">Facebook</a>
+        </div>
+      </div>
+      <img src="images/Robert-Downey-Jr-No-Background.png" alt="Tony Stark" class="bg-img">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="page">
+    <div class="about-content fade-in">
+      <div class="text">
+        <h2>ABOUT</h2>
+        <address>Email: Tonystark@email.com</address><br>
+        <p>
+          Iron Man’s missions span a vast and complex legacy, beginning with his personal battle in <i>Demon in a Bottle</i>, where Tony Stark confronts alcoholism and corporate sabotage. In <i>Armor Wars</i>, he takes on rogue tech users, even clashing with allies. <i>Extremis</i> redefines him as a biotech-enhanced hero, while <i>The Five Nightmares</i> pits him against Ezekiel Stane’s deadly innovations. He faces betrayal in <i>Iron Monger</i>, rebuilds his mind in <i>Stark Disassembled</i>, and sacrifices his memories in <i>World’s Most Wanted</i>. <i>The Secret Origin of Tony Stark</i> reveals alien ties to his birth, and <i>Iron Metropolitan</i> sees him attempt a utopian city.
+        </p>
+        <p><b>Location:</b> New York, USA</p>
+      </div>
+      <img src="images/Robert-Downey-Jr-No-Background.png" alt="Tony Stark portrait" class="portrait">
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume" class="page">
+    <div class="resume-content fade-in">
+      <div class="skills">
+        <h3>Armour Skills</h3>
+        <ul>
+          <li>Jet boots <span class="bar"><span style="width:90%"></span></span></li>
+          <li>ARC Reactor<span class="bar"><span style="width:85%"></span></span></li>
+          <li>Superhuman Durability and Strength <span class="bar"><span style="width:70%"></span></span></li>
+          <li>J.A.R.V.I.S <span class="bar"><span style="width:60%"></span></span></li>
+        </ul>
+
+        <h3>Languages</h3>
+        <ul>
+          <li>English <span class="bar"><span style="width:100%"></span></span></li>
+          <li>Arabic <span class="bar"><span style="width:60%"></span></span></li>
+          <li>Turkish <span class="bar"><span style="width:40%"></span></span></li>
+        </ul>
+      </div>
+
+      <div class="experience">
+        <h3>Experience</h3>
+        <p>Tony Stark, a genius inventor and CEO of Stark Industries, revolutionized technology with the Iron Man suits and Arc Reactor energy. He led global defense efforts with the Avengers, mentored young heroes, and pioneered AI systems like J.A.R.V.I.S. His innovations and sacrifices made him a symbol of courage, intellect, and legacy.
+        </p>
+        <h3>Education</h3>
+        <p>- Phillips Academy (Preparatory School)<br>
+        - Massachusetts Institute of Technology (MIT)<br>
+        - Graduated at age 17<br>
+        - Degrees in Mechanical Engineering, Electrical Engineering, and Physics
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="page">
+    <div class="portfolio-content fade-in">
+      <h2>Portfolio</h2>
+      <div class="gallery">
+        <img src="images/wp4303081.jpg" alt="Iron Man Suit 1">
+        <img src="images/wp4503568.jpg" alt="Iron Man Suit 2">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Stark Industries. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const navLinks = document.querySelectorAll('.nav a');
+    const pages = document.querySelectorAll('.page');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = link.dataset.page;
+
+        navLinks.forEach(a => a.classList.remove('active'));
+        link.classList.add('active');
+
+        pages.forEach(page => {
+          page.classList.remove('active');
+          if (page.id === target) page.classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
